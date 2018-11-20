@@ -1,6 +1,6 @@
-{{ArosNav}}
-
 ==Introduction==
+
+
 AROS is a choice/option of an open source, portable AmigaOS that is "source compatible" with OS3.1. Aros x86 apps would need to be recompiled for Aros 68k. However, system friendly 68K AmigaOS (AOS) binaries will run out of the box on Aros 68k. AROS could be the life line for Amiga68K as future kickstart/wb upgrades, i.e. potential for CD-Rom boot, usb boot, potential replacements for all outdated OS parts, standards for drivers, standards for RTG, standards for PCI access.
 
 The AROS kernel rom can be used with the existing OS1.3, OS2.0, OS2.05, OS3.0 or OS3.1 to varying degrees of success - certain hardware will be supported but others will still be a work in progress. AROS rom can be used together with the rest of AROS to replace any commercial rom + workbench combination like high end Amigas and, in the future, possibly for [http://eab.abime.net/showthread.php?t=44211&page=3 Replay] or [http://www.apollo-core.com/knowledge.php?b=0 Vampire/Apollo Core]. You use as much of AROS as you need/require.
@@ -1959,5 +1959,3 @@ Windows  doesn't  allow  to  poll the loop, this is why i had to deal with  thre
  [[Aros/Platforms/68k support/Developer/Exec|Developer Exec]]
  [[Aros/Platforms/68k support/Developer/HIDD|Developer HIDD]]
  [[Aros/Platforms/68k support/Developer/Libraries|Developer Libraries]]
-
-{{BookCat}}
