@@ -1,38 +1,6 @@
 ==Introduction==
 
 
-AROS is a choice/option of an open source, portable AmigaOS that is "source compatible" with OS3.1. Aros x86 apps would need to be recompiled for Aros 68k. However, system friendly 68K AmigaOS (AOS) binaries will run out of the box on Aros 68k. AROS could be the life line for Amiga68K as future kickstart/wb upgrades, i.e. potential for CD-Rom boot, usb boot, potential replacements for all outdated OS parts, standards for drivers, standards for RTG, standards for PCI access.
-
-The AROS kernel rom can be used with the existing OS1.3, OS2.0, OS2.05, OS3.0 or OS3.1 to varying degrees of success - certain hardware will be supported but others will still be a work in progress. AROS rom can be used together with the rest of AROS to replace any commercial rom + workbench combination like high end Amigas and, in the future, possibly for [http://eab.abime.net/showthread.php?t=44211&page=3 Replay] or [http://www.apollo-core.com/knowledge.php?b=0 Vampire/Apollo Core]. You use as much of AROS as you need/require.
-
-Most AROS programs are written in C using the Amiga API, some of them in C++. Every night these programs are compiled for a lot of CPUs: i386, AMD64, PPC, ARM and M68k.
-
-AROS sources have always been more or less M68K binary compatible (even all library sources have complete 68k register parameters defined and most public structures are 1:1 identical). It is actually designed for 68k from the beginning. A working, binary compatible version of AROS on real Amiga's is pretty much the holy grail for determining how compatible AROS is with AmigaOS (TM).
-
- aros IS amiga binary compatible ONLY in the 68k version, all the others are just source code compatible
-
-"Most games don't use much from the operating system and Aros68k is binary compatible with Amiga OS3.1 anyway. The Apollo Core of the Vampire has a CPU that implements all the (integer) instructions of all the Motorola 680x0 so any games that use instructions from the 68020 that are not included in the 68040 or 68060 will still boot from floppy on a Vampire. However some games have issues with any faster processor, WHDLoad has fixes for those and the Vampire also has a setting to improve compatibility. In the future the Vampire is also likely to allow AGA only games to be played on the OCS and ECS Amigas"
-
-aros68k is binary compatible with a range of amiga operating systems, kickstarts or workbenches, whatever you would call them from1.x to 3.x. the compatibility may not be perfect or complete in just every area, but this is the goal.
-So from software point of view you simply run amiga 68k software on aros. its interchangeable. same for libraries, mui classes, device drivers, things like that.  You can use your amiga usb hardware with the device driver delivered by your vendor.
-
-The point of AROS being open source is that it means people can take it in whatever direction they want - those that want just original hardware can stick with that and still get enhancements; those that want to use all kinds of expansions can get them better integrated with the core. And those who want different hardware altogether can still enjoy an AmigaOS like OS.
-
-if compiled for 68k it is from view of software like AmigaOS (TM) 3.1 with similar or identical API
-
-Software does not need to be compiled for Aros, just that the libraries are compiled from Aros sources and not the original apps. When Aros was ported to 68k Toni Wilen did a great job to develop kickstart replacements that are now part of Aros. For a long time Aros 68k lived there only used by few people then Vampire/Apollo became reality and Aros offers many advantages there. At the moment limitations (f.e. in certain graphic areas) and bugs are removed then Aros will run on Vampire. It has many advantages compared to 3.1 and still only low hardware requirements, like AHI, USB-Support (Poseidon), Themeing, Network stack and much more
-
-Make sure to get the ISO from the [http://aros.sourceforge.net/download.php#nightly-builds AROS site] or the alternate [http://aros.sourceforge.net/downloads/ Sourceforge site] - it's in AmigaOS HUNK format. The tarball ([http://amifind.platon42.de/cgi-bin/amifind?query=bzip2&dir=-1&mode=and bzip2(bz2)] archive is for debugging AROS itself, and is in ELF format. The .adf and rom bins can also be found inside the distfiles directory. Look here for an alternate [http://aros68k.org/ build and compile chain].
-
-A list of the daily updates are available from [https://github.com/ezrec ezrec clone mirror],  [http://repo.or.cz/w/AROS.git Repo] or [http://www.ohloh.net/p/aros/commits Ohloh]. A digest of the latest news from the AROS world can be found at [http://planet-aros.heimstetten.net/ AROS Planet].
-
-Aros-Exec [http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&topic_id=4093&forum=2 Phase 1 thread], [http://aros-exec.org/modules/newbb/viewtopic.php?topic_id=5388&forum=2&post_id=51325#forumpost51325 Phase 2 thread], Amiga.org [http://www.amiga.org/forums/showthread.php?t=54840 Phase 1 thread], [http://www.amiga.org/forums/showthread.php?t=55226&page=3 Phase 2 thread] and EAB [http://eab.abime.net/showthread.php?p=713685 first thread] and [http://eab.abime.net/showthread.php?t=56211&page=6 Second thread - on going]. Natami [http://www.natami.net/knowledge.php?b=2&note=25408&order=&x=0 thread], 
-[http://amigaworld.net/modules/newbb/viewtopic.php?topic_id=32971&forum=28 AW.net] 
-[http://www.minimig.net/viewtopic.php?f=3&t=372 Minimig] and
-[http://www.evillabs.net/wiki/index.php/AROS_m68k-amiga EvilWiki Blog].
-
-[http://www.evillabs.net/wiki/index.php/AROS_m68k-amiga_Status Status] of aros m68k applications
-
 ==Installing==
 
 ===Actual Hardware===
